@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-message="extName">Vidsola</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="settings.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <p id="error" role="alert" hidden></p>
+    <form hidden autocomplete="off">
+      <header>
+        <label for="enabled" class="brand">
+          <img src="icon128.png" width="32" height="32" alt="">
+          <strong>Vidsola</strong>
+        </label>
+        <label class="locale">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.7" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <ellipse cx="12" cy="12" rx="4" ry="10"/>
+            <path d="M2 12h20"/>
+          </svg>
+          <select name="language" data-label="language">
+            <option value="auto" data-message="auto"></option>
+          </select>
+        </label>
+        <label class="row">
+          <span id="status" aria-hidden="true"></span>
+          <input type="checkbox" id="enabled" name="enabled" role="switch" data-label="extName">
+        </label>
+      </header>
+      <fieldset id="options" data-label="options">
+        <section id="player" data-label="player"></section>
+        <div id="groups"></div>
+      </fieldset>
+    </form>
+  </main>
+</body>
+</html>

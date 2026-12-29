@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
+*.pem
+*.crx
+*.log
+.env*
+extension/_metadata/
+dist/

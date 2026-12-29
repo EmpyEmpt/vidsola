@@ -1,0 +1,52 @@
+/* Only the watch layout should be clipped. overflow-y:hidden alone would
+   make the other axis auto, allowing keyboard scrolling on #page-manager. */
+html[data-vidsola~="arrows"] #page-manager:has(> ytd-watch-flexy:not([hidden])),
+html[data-vidsola~="arrows"] ytd-watch-flexy:not([hidden]) {
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+/* Let YouTube size its own video and controls, including portrait videos. */
+html[data-vidsola~="tall"] ytd-watch-flexy[theater]:not([fullscreen]):not([hidden])
+  :is(#full-bleed-container, #player-full-bleed-container, #player-theater-container) {
+  height: 100dvh !important;
+  min-height: 0 !important;
+  max-height: 100dvh !important;
+}
+html[data-vidsola~="tall"] ytd-app:has(ytd-watch-flexy[theater]:not([fullscreen]):not([hidden])) {
+  #page-manager { margin-top: 0 !important; }
+  /* A thin hover target keeps search accessible at the upper edge. */
+  #masthead-container { transition: translate 140ms ease; }
+}
+html[data-vidsola~="tall"]:not([data-vidsola-scrolled]) ytd-app:has(ytd-watch-flexy[theater]:not([fullscreen]):not([hidden])) #masthead-container:not(:hover):not(:focus-within) {
+    translate: 0 calc(-100% + 3px);
+    opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-vidsola~="tall"] #masthead-container { transition: none !important; }
+}
+
+/* Preserve the native aspect ratio and use the space freed by the sidebar. */
+html[data-vidsola~="sidebar"] ytd-watch-flexy {
+  #secondary { display: none !important; }
+  #primary { min-width: 0 !important; }
+}
+html[data-vidsola~="sidebar"] ytd-watch-flexy[is-two-columns_]:not([theater]):not([fullscreen]) {
+  --ytd-watch-flexy-max-player-width: calc((100dvh - var(--ytd-masthead-height, 56px) - var(--ytd-watch-flexy-top-padding, 12px) - 48px) * var(--ytd-watch-flexy-width-ratio, 16) / var(--ytd-watch-flexy-height-ratio, 9)) !important;
+}
+
+html[data-vidsola~="arrows"] #movie_player .vidsola-seek-time {
+  position: absolute;
+  z-index: 60;
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  padding: 6px 13px;
+  border-radius: 8px;
+  background: rgb(18 19 22 / 88%);
+  color: #fff;
+  font: 600 16px/1.3 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  white-space: pre;
+}
