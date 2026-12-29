@@ -1,0 +1,16 @@
+Pulsa T en un vídeo para que el modo cine ocupe toda la altura de la pestaña sin recortar la imagen. Acerca el puntero al borde superior o pulsa / para volver a ver el buscador.
+
+Usa las flechas ← y → para retroceder o avanzar 5, 10, 15 o 30 segundos sin desplazar la página hacia los lados. Verás la nueva posición por un instante. En el buscador y los comentarios, las flechas siguen moviendo el cursor.
+
+Elige qué quieres ver
+• Oculta los Shorts, las recomendaciones y las tarjetas finales.
+• Configura por separado el contenido de Inicio y los comentarios.
+• Controla la barra lateral, la lista de reproducción, el chat y las notificaciones.
+• Desactiva la reproducción automática con el interruptor de YouTube. El sitio puede recordar esta opción aunque desactives Vidsola.
+
+El panel está disponible en español, inglés y ruso. Puedes elegir un idioma o usar el del navegador. Los ajustes se guardan en tu dispositivo.
+
+Vidsola es una extensión gratuita de código abierto con licencia MIT. Funciona en www.youtube.com en navegadores de escritorio. Sin registro, analítica ni código remoto.
+
+Código fuente y ayuda
+https://github.com/EmpyEmpt/vidsola

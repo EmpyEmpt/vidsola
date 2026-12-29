@@ -21,4 +21,3 @@ with ZipFile(out, "w") as archive:
         entry.external_attr = 0o100644 << 16
         archive.writestr(entry, path.read_bytes(), compress_type=ZIP_DEFLATED)
 print(out)
-

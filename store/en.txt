@@ -1,0 +1,16 @@
+Make YouTube's theater mode fill your browser tab. Press T on a video to use the available height without cropping the picture. Move your pointer to the top edge or press / to bring back search.
+
+Use the left and right arrow keys to skip 5, 10, 15 or 30 seconds without scrolling the page sideways. A timestamp shows where you landed. You can still move the cursor in search and comments.
+
+Choose what stays on screen
+• Hide Shorts, recommendations and end cards.
+• Keep the Home feed and comments or hide them separately.
+• Control the sidebar, playlist, live chat, notifications and more.
+• Turn off autoplay using YouTube's own switch. YouTube may remember that setting after you disable Vidsola.
+
+The popup supports English, Spanish and Russian. Choose a language or follow your browser. Your preferences stay on your device.
+
+Vidsola is free and open source under the MIT license. It runs on desktop www.youtube.com. No account, analytics or remote code.
+
+Source and support
+https://github.com/EmpyEmpt/vidsola
