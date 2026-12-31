@@ -1,0 +1,142 @@
+<!doctype html>
+<!-- Serve the repo root on localhost. Capture /store/gallery.html?lang=en,slide=1
+     through slide=5 for en, ru and es at 1280 × 800, device scale 1.
+     The frame renders the shipped popup with in-memory example preferences. -->
+<meta charset="UTF-8">
+<title>Vidsola · Store gallery</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;font-family:"Segoe UI",sans-serif;background:#191821;color:#201c2b}
+#scene{position:absolute;inset:0;width:100%;height:100%}
+main{position:absolute;left:76px;top:74px}
+b{display:flex;align-items:center;gap:14px;font-size:34px;letter-spacing:-1.3px}
+h1{font-size:76px;letter-spacing:-.049em;line-height:1.04;margin:36px 0 0;font-weight:700;white-space:pre}
+p{font-size:30px;font-weight:500;line-height:1.28;letter-spacing:-.02em;margin-top:24px;white-space:pre}
+#panel{position:absolute;overflow:hidden;border-radius:26px;box-shadow:0 24px 60px #10101e55,0 2px 6px #10101e22;transform-origin:top left;background:#17181c;width:364px}
+iframe{border:0;width:364px;height:760px;display:block;pointer-events:none}
+footer{position:absolute;left:78px;bottom:61px;width:575px;color:white;font-size:22px;font-weight:600;display:flex;align-items:center;gap:20px}
+i{height:6px;border-radius:6px;flex:auto;background:#fff3;position:relative}
+i:before{content:"";position:absolute;width:var(--time);background:#ffb579;inset:0;border-radius:6px}
+i:after{content:"";position:absolute;left:var(--time);top:-6px;background:#ffb579;width:18px;height:18px;border-radius:50%}
+strong{box-sizing:content-box;width:7px;height:22px;border:6px solid white;border-width:0 6px}
+.s2 main,.s3 main{text-align:center;left:0;right:0;top:56px}
+.s2 b,.s3 b{justify-content:center}
+.s2 h1,.s3 h1{margin-top:22px}
+.s2 footer,.s3 footer{width:1124px}
+.s2 #frame{display:block}
+#frame{display:none;position:absolute;inset:30px;border:6px solid #fff9;border-radius:10px;mask:conic-gradient(black 0 0) 0 0/100% 100%}
+.s5{color:#fff7ee}
+.s5 strong{border-width:12px 0 12px 20px;width:0;height:0;border-color:transparent transparent transparent white}
+</style>
+<svg id="scene" viewBox="0 0 1280 800">
+<defs>
+<linearGradient id="sky" x2="0.22" y2="1"><stop stop-color="var(--a)"/><stop offset=".58" stop-color="var(--b)"/><stop offset="1" stop-color="var(--c)"/></linearGradient>
+<path id="bird" d="M-23 -7 Q-9 -8 0 0 Q10 -9 22 -6 Q9 -4 0 5 Q-11 -5 -23 -7"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H1280V800H0Z"/>
+<g id="stars" fill="#fff"></g>
+<circle id="sun" r="118" fill="#fff2c7"/>
+<g id="hills"></g>
+<g id="flock" fill="var(--f)"><use href="#bird"/><use href="#bird" transform="translate(-60 29) scale(.71)"/><use href="#bird" transform="translate(49 18) scale(.45)"/></g>
+</svg>
+<div id="frame"></div>
+<main>
+<b><svg width="40" height="40" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="4" d="M2 14V4H12 M28 4H38V14 M38 26V36H28 M12 36H2V26"/><path fill="currentColor" d="M14 10L30 20 14 30Z"/></svg>Vidsola</b>
+<h1></h1><p></p>
+</main>
+<div id="panel"><iframe title="Vidsola"></iframe></div>
+<footer><strong></strong><span></span><i></i>08:54</footer>
+<script type="module">
+const query = new URLSearchParams(location.search.replace(",", "&"));
+const n = Number(query.get("slide") || 1);
+const lang = ["ru","es"].includes(query.get("lang")) ? query.get("lang") : "en";
+const $ = selector => document.querySelector(selector);
+const copy = {
+  en: [
+    ["Hide Shorts &\nrecommendations.", 73],
+    ["Full-height theater mode", 80, "Press T to fill the tab without cropping the video."],
+    ["Choose your skip interval", 78, "Use ← and → to seek without moving the page."],
+    ["Keep the chat.\nSkip the\nsuggestions.", 71],
+    ["Hide end cards.\nStop autoplay.", 75]
+  ],
+  ru: [
+    ["YouTube без\nShorts и\nрекомендаций", 70],
+    ["Театр на всю высоту", 82, "Нажмите T, чтобы развернуть видео во вкладке без обрезки."],
+    ["Выберите шаг перемотки", 76, "Стрелки ← и → перематывают видео. Страница остаётся на месте."],
+    ["Чат и плейлист\nбез лишних\nрекомендаций", 68],
+    ["Без конечных\nзаставок и\nавтозапуска", 70]
+  ],
+  es: [
+    ["YouTube sin\nShorts ni\nrecomendaciones", 69],
+    ["Modo cine a toda altura", 79, "Pulsa T para llenar la pestaña sin recortar el vídeo."],
+    ["Elige cuánto saltar", 82, "Avanza o retrocede con ← y → sin mover la página."],
+    ["Conserva el chat\ny las listas sin\nrecomendaciones", 65],
+    ["Sin tarjetas ni\nreproducción\nautomática", 72]
+  ]
+};
+const [headline,size,caption] = copy[lang][n-1];
+document.documentElement.lang = lang;
+document.body.className = "s"+n;
+$("h1").textContent = headline;
+$("h1").style.fontSize = size+"px";
+$("p").textContent = caption || "";
+const colors = [
+  "ffe3bb ffb374 fd7358 f37b57 b75054 733951 432b4b 201c2b",
+  "dbf9f2 87dcd5 fce2ab 58b6bf 348a9b 205e7b 1c405b 152338",
+  "e4e6ff a5bafe ffa6a7 8388dc 625ebb 4b4490 322d6a 201b41",
+  "fff6c1 ffcb7c ff9d63 e88c53 bb5942 8a3d45 512e41 271e31",
+  "151832 4c438f f99c9e 9a5d97 614982 493464 2b224f 16152e"
+][n-1].split(" ");
+colors.forEach((v,i)=>document.body.style.setProperty("--"+"abcdefgh"[i],"#"+v));
+const [x,y,bx,by] = [[595,505,318,430],[1030,456,211,377],[208,470,1110,375],[515,500,254,469],[528,484,300,464]][n-1];
+$("#sun").setAttribute("cx",x);
+$("#sun").setAttribute("cy",y);
+$("#flock").setAttribute("transform","translate("+bx+" "+by+")");
+if (n===5) {
+  for (let j=0;j<90;j++) $("#stars").innerHTML += '<circle cx="'+((117*j+43*j*j)%1280)+'" cy="'+(157*j%445)+'" r="'+(j%3+.5)+'" opacity=".55"/>';
+  $("#sun").setAttribute("r",90);
+}
+const ridges = [
+  "M0 443L98 417 196 458 259 445 370 485 461 463 546 494 637 473 718 485 940 402 1280 430",
+  "M0 360L116 401 136 426 222 455 258 485 338 508 401 546 508 564 659 517 692 527 757 476 825 445 900 411 1090 478 1280 399",
+  "M0 453L60 480 121 476 197 526 300 550 459 637 559 575 612 575 796 489 897 487 1040 391 1180 436 1280 381",
+  "M0 479L94 527 143 539 310 613 457 643 552 629 746 533 879 484 1043 553 1280 472",
+  "M0 574L130 610 210 619 370 667 444 666 655 619 799 541 915 536 1087 618 1280 555"
+];
+const waves = [
+  "M0 487Q171 409 425 491T893 472T1280 451",
+  "M0 452C305 498 332 617 604 528S1035 447 1280 552",
+  "M0 604Q206 465 527 571T1022 550T1280 526",
+  "M0 535C287 563 332 713 682 607S1078 572 1280 612",
+  "M0 603Q255 702 579 640T1027 639T1280 612"
+];
+const paths = n===1||n===3||n===5 ? ridges : waves;
+$("#hills").innerHTML = paths.map((d,i)=>'<path fill="#'+colors[i+3]+'" d="'+d+'V800H0Z"/>').join("");
+if(n===3) $("#hills").setAttribute("transform","translate(1280 0) scale(-1 1)");
+const time = [64,178,272,406,534][n-1];
+$("footer span").textContent = "0"+Math.floor(time/60)+":"+String(time%60).padStart(2,"0");
+document.body.style.setProperty("--time",(time/534*100)+"%");
+const base = new URL("../extension/",location.href);
+const messages = await (await fetch(base+"_locales/"+lang+"/messages.json")).json();
+const source = await (await fetch(base+"popup.html")).text();
+const prefs = n===4 ? {sidebar:false,playlist:false,chat:false} : n===3 ? {step:15} : {};
+const shim = 'window.chrome={i18n:{getMessage:k=>('+JSON.stringify(messages)+')[k].message,getUILanguage:()=>"'+lang+'"},storage:{local:{get:async v=>Object.assign(v,'+JSON.stringify(prefs)+')}}}';
+const frame = $("iframe");
+frame.onload = () => {
+  const d = frame.contentDocument;
+  const groups = d.querySelectorAll("details");
+  if(n>=4) groups[n-3].open=true;
+  const top = el=>el.getBoundingClientRect().top;
+  const bottom = el=>el.getBoundingClientRect().bottom;
+  const [scale,left,start,end,center] = [
+    [1.16,775,0,bottom(d.querySelector("form")),400],
+    [2.22,236,0,bottom(d.querySelector("#player .row"))+7,419],
+    [2.03,271,top(d.querySelector('[name=arrows]').parentElement)-6,bottom(d.querySelector("#steps"))+11,421],
+    [1.52,671,top(groups[1]),bottom(groups[1]),400],
+    [1.50,680,top(d.querySelector('[name=autoplay]').parentElement),bottom(groups[2]),400]
+  ][n-1];
+  frame.style.marginTop=-start+"px";
+  Object.assign($("#panel").style,{height:end-start+"px",left:left+"px",top:center-(end-start)*scale/2+"px",transform:"scale("+scale+")"});
+};
+frame.srcdoc = source.replace("<head>",'<head><base href="'+base+'"><script>'+shim+'<\/script>');
+</script>

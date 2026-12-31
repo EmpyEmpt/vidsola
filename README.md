@@ -4,9 +4,9 @@
 
 Make theater mode fill your browser tab. Seek with **←** and **→** without moving the page sideways. Choose which parts of YouTube to hide.
 
-[Download the latest ZIP](https://github.com/EmpyEmpt/vidsola/releases/latest) · [Contribute](CONTRIBUTING.md) · [Privacy](PRIVACY.md)
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/hkdjgmolpjpgcbeneokfepllbnjekdfe) · [Download ZIP](https://github.com/EmpyEmpt/vidsola/releases/latest) · [Contribute](CONTRIBUTING.md) · [Privacy](PRIVACY.md)
 
-### Install
+### Install from source
 
 1. Download the **vidsola** release ZIP and extract it into a folder you can keep. If you cloned this repo, use the `extension` directory directly.
 2. Open **Manage extensions** in desktop Chrome or Dia. Turn on **Developer mode**, then choose **Load unpacked**.

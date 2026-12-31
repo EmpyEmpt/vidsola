@@ -1,6 +1,6 @@
 {
-  "extName": { "message": "Vidsola for YouTube" },
-  "extDescription": { "message": "Use full-height theater mode, choose how far the arrow keys skip, and hide Shorts, recommendations and other distractions." },
+  "extName": { "message": "Vidsola for YouTube – Hide Shorts & Recommendations" },
+  "extDescription": { "message": "Hide YouTube Shorts, recommendations and end screens. Fill your tab in theater mode and choose how far the arrow keys skip." },
   "language": { "message": "Popup language" },
   "auto": { "message": "Auto" },
   "on": { "message": "On" },

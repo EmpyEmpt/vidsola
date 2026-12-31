@@ -1,16 +1,23 @@
-Make YouTube's theater mode fill your browser tab. Press T on a video to use the available height without cropping the picture. Move your pointer to the top edge or press / to bring back search.
+Hide YouTube Shorts, sidebar recommendations and end screens without losing your Home feed or comments. Vidsola keeps both visible by default. You can hide either one separately.
 
-Use the left and right arrow keys to skip 5, 10, 15 or 30 seconds without scrolling the page sideways. A timestamp shows where you landed. You can still move the cursor in search and comments.
+Choose what stays on YouTube
+• Hide Shorts from feeds, search results and navigation. Direct links to Shorts still work.
+• Hide the entire sidebar or keep live chat and playlists while hiding suggested videos.
+• Remove end cards, the grid of videos that appears after playback, and pop-up hints.
+• Hide notifications, mixes and extra collections in search results.
 
-Choose what stays on screen
-• Hide Shorts, recommendations and end cards.
-• Keep the Home feed and comments or hide them separately.
-• Control the sidebar, playlist, live chat, notifications and more.
-• Turn off autoplay using YouTube's own switch. YouTube may remember that setting after you disable Vidsola.
+Watch in full-height theater mode
+Press T to fill the browser tab without cropping the video. Move your pointer to the top edge or press / to bring back the search bar.
 
-The popup supports English, Spanish and Russian. Choose a language or follow your browser. Your preferences stay on your device.
+Skip with the arrow keys
+Press ← or → to go back or forward 5, 10, 15 or 30 seconds without scrolling the page sideways. A timestamp briefly shows where you landed. When you type in search or comments, the arrows still move the cursor.
 
-Vidsola is free and open source under the MIT license. It runs on desktop www.youtube.com. No account, analytics or remote code.
+Control autoplay
+Vidsola turns off autoplay using YouTube’s own switch. YouTube may remember that setting even after you disable Vidsola. To restore autoplay, uncheck “Turn off autoplay” in Vidsola, then turn it on in the player.
 
-Source and support
+Vidsola works only on the desktop site at www.youtube.com. The settings panel is available in English, Spanish and Russian.
+
+Vidsola is free and open source under the MIT license. It saves your preferences on your device and collects no personal data. No account, analytics or remote code.
+
+Source code and support
 https://github.com/EmpyEmpt/vidsola

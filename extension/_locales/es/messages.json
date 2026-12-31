@@ -1,6 +1,6 @@
 {
-  "extName": { "message": "Vidsola para YouTube" },
-  "extDescription": { "message": "Amplía el modo cine a toda la altura, ajusta el salto con las flechas y oculta Shorts, recomendaciones y otras distracciones." },
+  "extName": { "message": "Vidsola para YouTube – Oculta Shorts y recomendaciones" },
+  "extDescription": { "message": "Oculta Shorts, recomendaciones y pantallas finales. Amplía el modo cine y elige cuántos segundos saltar con las flechas." },
   "language": { "message": "Idioma del panel" },
   "auto": { "message": "Auto" },
   "on": { "message": "Activo" },

@@ -1,16 +1,23 @@
-Pulsa T en un vídeo para que el modo cine ocupe toda la altura de la pestaña sin recortar la imagen. Acerca el puntero al borde superior o pulsa / para volver a ver el buscador.
+Oculta los Shorts de YouTube, las recomendaciones de la barra lateral y las pantallas finales sin perder los vídeos de Inicio ni los comentarios. Vidsola muestra ambos de forma predeterminada. Puedes ocultarlos por separado.
 
-Usa las flechas ← y → para retroceder o avanzar 5, 10, 15 o 30 segundos sin desplazar la página hacia los lados. Verás la nueva posición por un instante. En el buscador y los comentarios, las flechas siguen moviendo el cursor.
+Elige qué quieres ver en YouTube
+• Oculta los Shorts en Inicio, en los resultados de búsqueda y en el menú de navegación. Los enlaces directos a Shorts siguen funcionando.
+• Oculta toda la barra lateral o conserva el chat en directo y las listas de reproducción sin ver vídeos recomendados.
+• Quita las tarjetas finales, la cuadrícula de vídeos que aparece al terminar y las sugerencias emergentes.
+• Oculta las notificaciones, los mixes y las colecciones en los resultados de búsqueda.
 
-Elige qué quieres ver
-• Oculta los Shorts, las recomendaciones y las tarjetas finales.
-• Configura por separado el contenido de Inicio y los comentarios.
-• Controla la barra lateral, la lista de reproducción, el chat y las notificaciones.
-• Desactiva la reproducción automática con el interruptor de YouTube. El sitio puede recordar esta opción aunque desactives Vidsola.
+Modo cine a toda la altura
+Pulsa T para que el reproductor ocupe toda la pestaña sin recortar la imagen. Acerca el puntero al borde superior o pulsa / para volver a ver el buscador.
 
-El panel está disponible en español, inglés y ruso. Puedes elegir un idioma o usar el del navegador. Los ajustes se guardan en tu dispositivo.
+Avanza y retrocede con el teclado
+Usa las flechas ← y → para retroceder o avanzar 5, 10, 15 o 30 segundos sin desplazar la página hacia los lados. Verás la nueva posición por un instante. Al escribir en el buscador o en los comentarios, las flechas siguen moviendo el cursor.
 
-Vidsola es una extensión gratuita de código abierto con licencia MIT. Funciona en www.youtube.com en navegadores de escritorio. Sin registro, analítica ni código remoto.
+Controla la reproducción automática
+Vidsola desactiva la reproducción automática con el interruptor de YouTube. El sitio puede recordar este ajuste aunque desactives la extensión. Para volver a activarla, desmarca «Desactivar la reproducción automática» en Vidsola y actívala en el reproductor.
+
+Vidsola solo funciona en la versión de escritorio de www.youtube.com. El panel de ajustes está disponible en español, inglés y ruso.
+
+Vidsola es una extensión gratuita de código abierto con licencia MIT. Guarda tus preferencias en tu dispositivo y no recopila datos personales. No requiere registro ni usa herramientas de análisis o código remoto.
 
 Código fuente y ayuda
 https://github.com/EmpyEmpt/vidsola
